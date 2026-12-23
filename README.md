@@ -67,7 +67,9 @@ Meu objetivo a longo prazo é me tornar um engenheiro de software, me especializ
 
 <h2 align="center">📈 Gráfico de Atividade</h2>
 
-<img src="https://streak-stats.demolab.com?user=DevArthure&locale=en&mode=daily&theme=dark&background=000000&border=333333&stroke=333333&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&dates=888888&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DevArthure&locale=en&mode=daily&theme=dark&background=00000000&border=333333&stroke=333333&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&dates=888888&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph" />
+</p>
 
 <h2 align="center">⌘ Commit Activity</h2>
 
