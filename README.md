@@ -17,7 +17,7 @@ Interessado em desenvolvimento de software, engenharia de backend e em criar pro
 
 ##  <h2 align="center">🚀 Sobre mim </h2>
 
-<img align="right" src="creeper.png" width="280" alt="Developer Illustration"/>
+<img align="right" src="coroa.png" width="280" alt="Developer Illustration"/>
 
 Sou um estudante apaixonado por tecnologia e desenvolvimento de software, sempre explorando novos conceitos e aprimorando minhas habilidades de programação.
 
@@ -35,7 +35,7 @@ Meu objetivo a longo prazo é me tornar um engenheiro de software, me especializ
     <img src="https://skillicons.dev/icons?i=github" height="45" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="www.linkedin.com/in/arthur-e-228a953b1">
+  <a href="https://www.linkedin.com/in/arthuremanuel/">
     <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
   </a>
   &nbsp;&nbsp;&nbsp;
