@@ -28,7 +28,7 @@ Também administro o <strong>Café com Código</strong>, uma comunidade no Disco
 Meu objetivo a longo prazo é me tornar um engenheiro de software, me especializando em desenvolvimento de backend, conseguir vagas para o exterior e construir sistemas escaláveis.
 <br clear="right"/>
 
- <h2 align="center">🤝 Conectar</h2>
+ <h2 align="center">☁️ Conectar</h2>
 
 <p align="center">
   <a href="https://github.com/DevArthure">
@@ -84,8 +84,9 @@ Meu objetivo a longo prazo é me tornar um engenheiro de software, me especializ
   <img src="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph-dark.svg">
 </p>
 
-<h2 align="center">⌘ Filosofia</h2>
+<h2 align="center">🏛️ Filosofia</h2>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote"/>
 </p>
+
