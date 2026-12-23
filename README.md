@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="rei.png" alt="Banner" width="100%">
+  <img src="alpha.png" alt="Banner" width="100%">
 </p>
 
 <h1 align="center">Oi, Arthur Emanuel 👋🏻</h1>
