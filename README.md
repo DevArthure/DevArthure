@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Banner" width="100%">
+  <img src="rei.png" alt="Banner" width="100%">
 </p>
 
 <h1 align="center">Oi, Arthur Emanuel 👋🏻</h1>
@@ -17,7 +17,7 @@ Interessado em desenvolvimento de software, engenharia de backend e em criar pro
 
 ##  <h2 align="center">🚀 Sobre mim </h2>
 
-<img align="right" src="encantado.png" width="280" alt="Developer Illustration"/>
+<img align="right" src="coroa.png" width="280" alt="Developer Illustration"/>
 
 Sou um estudante apaixonado por tecnologia e desenvolvimento de software, sempre explorando novos conceitos e aprimorando minhas habilidades de programação.
 
