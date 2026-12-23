@@ -2,7 +2,7 @@
   <img src="banner.png" alt="Banner" width="100%">
 </p>
 
-<h1 align="center">Hi, Arthur Emanuel 👋🏻</h1>
+<h1 align="center">Oi, Arthur Emanuel 👋🏻</h1>
 
 <h3 align="center">Estudante e Desenvolvedor de Software em Formação</h3>
 
