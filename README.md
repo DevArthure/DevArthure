@@ -67,11 +67,10 @@ Meu objetivo a longo prazo é me tornar um engenheiro de software, me especializ
 
 <h2 align="center">📈 Gráfico de Atividade</h2>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=midnightshady&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16" alt="Activity Graph"/>
-</p>
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=DevArthure&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+</div>
 
-### 
 <h2 align="center">⌘ Commit Activity</h2>
 
 <picture>
