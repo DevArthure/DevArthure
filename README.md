@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="631f5c05464ae79e921ad59ded36b49b.jpg" alt="Banner" width="100%">
+  <img src="banner.png" alt="Banner" width="100%">
 </p>
 
 <h1 align="center">Hi, Arthur Emanuel 👋🏻</h1>
@@ -7,7 +7,7 @@
 <h3 align="center">Estudante e Desenvolvedor de Software em Formação</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=%3E+Fazendo+Magia+Com+C%C3%B3digo;%3E+Transformando+ideias+em+Software;%3E+If+It+Compiles%2C+It%27s+Staying;Just+Code+Nig" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=%3E+Fazendo+Magia+Com+C%C3%B3digo;%3E+Transformando+ideias+em+Software;%3E+Codando+o+que+Importa%2C+Do%27s+zero+ao+deploy;status:+building+backend+systems..."alt="Typing SVG" />
 </p>
 
 <p align="center">
