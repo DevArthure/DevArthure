@@ -57,14 +57,6 @@ Meu objetivo a longo prazo é me tornar um engenheiro de software, me especializ
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="48" alt="OpenCV" />
 </p>
 
-<h2 align="center">📊 Estatísticas do GitHub</h2>
-
-<div align="center">
-
-<img src="aqui" height="150"/>
-
-</div>
-
 <h2 align="center">📈 Gráfico de Atividade</h2>
 
 <p align="center">
