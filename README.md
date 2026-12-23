@@ -7,7 +7,7 @@
 <h3 align="center">Estudante e Desenvolvedor de Software em Formação</h3>
 
 <p align="center">
-  <img src= https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=+%3E+Fazendo+Magia+Com+Código;%3E+Transformando+ideias+em+Software;+%3E+If+It+Compiles%2C+It's++Staying;Just+Code+Nig alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=%3E+Fazendo+Magia+Com+C%C3%B3digo;%3E+Transformando+ideias+em+Software;%3E+If+It+Compiles%2C+It%27s+Staying;Just+Code+Nig" alt="Typing SVG" />
 </p>
 
 <p align="center">
