@@ -76,7 +76,7 @@ Meu objetivo a longo prazo é me tornar um engenheiro de software, me especializ
   <img src="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph-dark.svg">
 </p>
 
-<h2 align="center">🏛️ Filosofia</h2>
+<h2 align="center">☕ My Developer Community</h2>
 
 <p align="center">
   https://discord.gg/x2vxb3p6Kr
