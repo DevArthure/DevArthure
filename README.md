@@ -52,7 +52,7 @@ Meu objetivo a longo prazo é me tornar um engenheiro de software, me especializ
 
 <p align="center">
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+  <img src="AWS" height="48" alt="Pandas" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="48" alt="OpenCV" />
 </p>
