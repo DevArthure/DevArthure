@@ -47,7 +47,7 @@ Meu objetivo a longo prazo é me tornar um engenheiro de software, me especializ
 <h2 align="center">💻 Habilidades</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,javascript,typescript,golang,nodejs,windows" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,javascript,typescript,golang,nodejs,windows,aws" />
 </p>
 
 <p align="center">
